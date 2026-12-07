@@ -1,2 +1,2 @@
-# -employee-management-practice
+# employee-management-practice
 this is employee management portal
